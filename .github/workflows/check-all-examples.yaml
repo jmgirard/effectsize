@@ -14,4 +14,4 @@ name: check-all-examples
 
 jobs:
   check-all-examples:
-    uses: easystats/workflows/.github/workflows/check-all-examples.yaml@main
+    uses: easystats/workflows/.github/workflows/check-all-examples.yaml@stan-sysreqs
