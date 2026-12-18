@@ -13,4 +13,4 @@ name: pkgdown
 
 jobs:
   pkgdown:
-    uses: easystats/workflows/.github/workflows/pkgdown.yaml@main
+    uses: easystats/workflows/.github/workflows/pkgdown.yaml@stan-sysreqs
